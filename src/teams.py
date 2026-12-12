@@ -45,3 +45,4 @@ odds_names = {
     "Washington Capitals": "WSH",
     "Winnipeg Jets": "WPG",
 }
+kalshi_codes = {"LA": "LAK", "NJ": "NJD", "SJ": "SJS", "TB": "TBL"}
