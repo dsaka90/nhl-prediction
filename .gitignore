@@ -1,3 +1,6 @@
+# API keys
+.env
+
 # Python
 __pycache__/
 *.py[oc]
