@@ -17,3 +17,9 @@ wheels/
 
 # Raw data (too large for GitHub)
 data/
+
+# Goalie log lives in its own private repo
+log/
+
+# Mac files
+.DS_Store
